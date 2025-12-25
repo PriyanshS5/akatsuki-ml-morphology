@@ -1,0 +1,14 @@
+# Embeddings (never upload)
+embeddings_hog/
+embeddings_mobilenet/
+
+# Generated figures (bulk outputs)
+figures_mobilenet/
+figures/
+
+# Raw clustered images
+by_cluster_mobilenet/
+
+# Raw UVI PNGs
+uvi_*.png
+.DS_Store
